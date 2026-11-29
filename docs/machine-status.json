@@ -1,6 +1,6 @@
 {
   "schema": "WISDOM_FAMILY_CONSOLE_DAILY_V0_2",
-  "generated_at": "2026-11-28T20:58:18Z",
+  "generated_at": "2026-11-29T21:19:48Z",
   "workflow_state": "DAILY_CONSOLE_OK",
   "github": {
     "repository": "jsonwisdom/LEEANN",
@@ -13,31 +13,31 @@
     "actor": "jsonwisdom",
     "event": "schedule",
     "workflow": "Wisdom Family Console Daily Update",
-    "run_number": "119",
-    "run_id": "46189125110",
+    "run_number": "120",
+    "run_id": "46311507520",
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 7,
-    "pushed_at": "2026-11-28T15:47:09Z",
+    "pushed_at": "2026-11-29T15:49:16Z",
     "updated_at": "2026-11-12T16:31:27Z",
     "pages_enabled": false
   },
   "head": {
-    "sha": "09093c92964c2830608d02d1b65bf9227e1eb14c",
-    "short_sha": "09093c9296",
+    "sha": "28e19ff563ca029f50d28ec1ca9dec179d77ea61",
+    "short_sha": "28e19ff563",
     "author": "JayTree Sync",
     "author_email": "actions@users.noreply.github.com",
     "subject": "chore: refresh JayTree backward sync receipt",
-    "committed_at": "2026-11-28T15:47:08Z"
+    "committed_at": "2026-11-29T15:49:15Z"
   },
   "latest_human_commit": {
-    "sha": "09093c92964c2830608d02d1b65bf9227e1eb14c",
+    "sha": "28e19ff563ca029f50d28ec1ca9dec179d77ea61",
     "subject": "chore: refresh JayTree backward sync receipt",
     "author": "JayTree Sync",
-    "committed_at": "2026-11-28T15:47:08Z"
+    "committed_at": "2026-11-29T15:49:15Z"
   },
-  "commit_count": 293,
+  "commit_count": 295,
   "commits_24h": 1,
   "files_changed_24h": 1,
   "docs_file_count": 26,
@@ -45,6 +45,12 @@
   "index_sha256": "02cca6aa6a1c08f49e9665c66f38c34ca2b334c19ae5525fa25df1bca13d286f",
   "headline": "One human-authored commit crossed in the last 24 hours and touched 1 file(s).",
   "recent_commits": [
+    {
+      "sha": "28e19ff563ca029f50d28ec1ca9dec179d77ea61",
+      "subject": "chore: refresh JayTree backward sync receipt",
+      "author": "JayTree Sync",
+      "committed_at": "2026-11-29T15:49:15Z"
+    },
     {
       "sha": "09093c92964c2830608d02d1b65bf9227e1eb14c",
       "subject": "chore: refresh JayTree backward sync receipt",
@@ -74,12 +80,6 @@
       "subject": "chore: refresh JayTree backward sync receipt",
       "author": "JayTree Sync",
       "committed_at": "2026-11-24T18:11:24Z"
-    },
-    {
-      "sha": "4529e3490588834e369bda264577912b8b40bf38",
-      "subject": "chore: refresh JayTree backward sync receipt",
-      "author": "JayTree Sync",
-      "committed_at": "2026-11-23T18:40:56Z"
     }
   ],
   "changed_files_24h": [
